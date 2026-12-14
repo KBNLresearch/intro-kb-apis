@@ -1,3 +1,9 @@
+## Migration notice
+
+This repository has moved to Codeberg.
+
+<https://codeberg.org/KBNLresearch/intro-kb-apis>
+
 # Introduction to the KB APIs
 
 This [tutorial](tutorial.md) provides an easy introduction to working with the KB search and harvest APIs, aimed primarily at users with no programming experience. It covers everything you need to know to get started using the APIs, including:
